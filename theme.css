@@ -1,0 +1,50 @@
+/* Amon Flowers - blush paper, wine and leaf green, calligraphic Arabic */
+:root{--scheme:light;--bg:#f6eee9;--bg2:#efe3dc;--card:#fffaf7;--line:rgba(90,30,50,.12);--line2:rgba(122,31,61,.35);--tx:#2b1a20;--tx2:#4a3138;--mut:#7d666c;--acc:#7a1f3d;--acc2:#a83a5e;--accTx:#fff;--btn:#7a1f3d;--in:#fff;--disp:'Playfair Display',serif;--dispAr:'Aref Ruqaa',serif;--dispW:700;--r:22px;--rb:999px}
+html[lang=en] h1,html[lang=en] h2{font-weight:500;letter-spacing:-.01em}
+html[lang=en] h1 em,html[lang=en] h2 em{font-style:italic}
+em{color:var(--acc2)}
+.brand b{color:var(--acc)}
+html[lang=ar] .brand b{font-size:24px}
+.marquee{background:#2f4a3a;border:0}.mq div{color:#f6eee9;font-family:var(--disp);font-style:italic;font-size:20px}.mq i{color:#efb7c6}
+.reel{border-radius:200px 200px 24px 24px;border:6px solid #fffaf7;box-shadow:0 30px 60px -30px rgba(122,31,61,.45)}
+.reel figcaption{font-family:var(--disp);font-style:italic}
+.sv-panel,.why-c,.rv,.vcard,.book,.done{background:var(--card);box-shadow:0 20px 50px -35px rgba(122,31,61,.35)}
+.why-c .n{color:#2f4a3a;font-family:var(--disp);font-style:italic}
+.stars{color:#c0587a}
+.foot{background:#2b1a20;color:#f2e6e9}.foot .brand b{color:#fff}.foot .brand small,.foot .call{color:#efb7c6}.foot .soc{color:#d9c3c9}.demo{color:#a8939a}
+.tick{background:#2f4a3a}
+/* bouquet builder */
+.bq{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.bq-stage{position:sticky;top:90px;background:radial-gradient(circle at 50% 35%,#fff 0,#fbeff1 55%,#f2dfe3 100%);border-radius:28px;padding:24px;text-align:center;border:1px solid var(--line)}
+.bq-art svg{width:100%;max-width:380px;height:auto;margin:0 auto;display:block;filter:drop-shadow(0 18px 22px rgba(122,31,61,.18))}
+.bq-art svg>*{transition:all .3s}
+.bq-count{font-family:var(--disp);font-style:italic;color:var(--acc);font-size:20px;margin-top:4px}
+.bq-card{margin:14px auto 0;max-width:300px;background:#fff;border-radius:6px;padding:14px 18px;transform:rotate(-2deg);box-shadow:0 10px 24px -14px rgba(0,0,0,.35);text-align:start}
+.bq-card small{color:var(--acc);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.bq-card p{font-family:var(--disp);font-style:italic;font-size:19px;min-height:28px;overflow-wrap:anywhere}
+html[lang=ar] .bq-card p{font-family:var(--dispAr);font-style:normal}
+.bq-card p.empty{color:#c9b4ba}
+.bq-ctl{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px}
+.bq-l{font-weight:700;font-size:14px;color:var(--tx2)}
+.bq-fl{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fl-row{display:grid;grid-template-columns:22px 1fr 30px 22px 30px;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:.2s}
+.fl-row.on{border-color:var(--acc2);background:#fff6f8}
+.fl-row i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.fl-row span{font-size:14px;line-height:1.2}
+.fl-row button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line2);font-size:18px;line-height:1;color:var(--acc)}
+.fl-row button:hover{background:var(--acc);color:#fff}
+.fl-row b{text-align:center;font-variant-numeric:tabular-nums}
+.bq-tip{font-size:13px;margin-top:-6px}
+.bq-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg3 button{padding:10px 6px;border:1px solid var(--line2);border-radius:14px;font-weight:600;font-size:14px;display:grid;line-height:1.3}
+.seg3 button small{font-weight:400;color:var(--mut);font-size:12px}
+.seg3 button.on{background:var(--acc);color:#fff;border-color:var(--acc)}.seg3 button.on small{color:#f5cdd8}
+.sw{display:flex;flex-wrap:wrap;gap:6px}
+.sw button{display:flex;align-items:center;gap:6px;padding:6px 10px 6px 6px;border:1px solid var(--line);border-radius:999px;font-size:13px}
+.sw button i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.sw button.on{border-color:var(--acc);box-shadow:0 0 0 2px rgba(122,31,61,.15)}
+.bq-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#2f4a3a}
+.feat input,.feat select,.feat label{min-width:0}
+@media (max-width:900px){.bq{grid-template-columns:1fr}.bq-stage{position:static}}
+@media (max-width:520px){.bq-fl{grid-template-columns:1fr}.bq-two{grid-template-columns:1fr}.bq-ctl{padding:18px}}
